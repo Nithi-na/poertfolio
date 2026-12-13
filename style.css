@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #211747;
+    background-color: #ffffff;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background: #35147f;
+    color: white;
+    padding: 10px;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+a:focus-visible {
+    outline: 3px solid #e09b00;
+    outline-offset: 4px;
+}
+
+header {
+    background-color: #35147f;
+    color: white;
+    padding: 20px;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 60px 10%;
+}
+
+#home {
+    background-color: #eee8ff;
+    text-align: center;
+    padding: 100px 10%;
+}
+
+#home h2 {
+    font-size: 38px;
+    color: #4f28b8;
+}
+
+#home p {
+    margin: 20px 0;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #4f28b8;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+h2 {
+    color: #4f28b8;
+    margin-bottom: 20px;
+}
+
+#skills {
+    background-color: #f8f6ff;
+}
+
+#skills ul {
+    padding-left: 25px;
+}
+
+article {
+    background-color: #f2edff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+article h3 {
+    color: #35147f;
+}
+
+#contact a {
+    color: #35147f;
+}
+
+footer {
+    background-color: #24154e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+    #home h2 {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
